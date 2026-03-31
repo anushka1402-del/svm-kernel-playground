@@ -1,0 +1,14 @@
+# ============================================================
+# requirements.txt — SVM Kernel Playground
+# ============================================================
+# Install everything with:
+#   pip install -r requirements.txt
+#
+# Versions are pinned with == to guarantee the app works
+# exactly the same on your machine and on Streamlit Cloud.
+# ============================================================
+
+streamlit==1.55.0
+scikit-learn==1.8.0
+numpy==2.4.4
+matplotlib==3.10.8
